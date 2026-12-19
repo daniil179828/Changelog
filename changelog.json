@@ -1,5 +1,25 @@
 [
   {
+    "version": "v.1.4.5",
+    "roblox": "version-latest",
+    "date": "Jan 18, 2027",
+    "isNew": true,
+    "items": [
+      "[+] Overlay: new themes (Roblox, Overlay, FPS Counter, Neon)",
+      "[+] Overlay: font selection (Bahnschrift, Segoe UI, Consolas, Arial, Nunito Sans)",
+      "[+] Overlay: FPS counter styles (Default, Compact, Large)",
+      "[+] Overlay: high-performance GPU selection by default (NVIDIA/AMD)",
+      "[+] Overlay: live depth buffer and color frame preview in menu",
+      "[+] Overlay: gray theme design, removed target controls",
+      "[+] Launcher: new onboarding flow (Get Started → Download → Setup → ReShade effects → Tutorial)",
+      "[+] Launcher: GPU detection and performance profile setup",
+      "[+] Launcher: selective ReShade effects download with search",
+      "[+] Launcher: installation split into game files and ReShade core",
+      "[+] Optimization: depth buffer zero-copy transport, low-latency mode",
+      "❤️"
+    ]
+  },
+  {
     "version": "v.1.4.1",
     "roblox": "version-latest",
     "date": "Oct 25, 2026",
